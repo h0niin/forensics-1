@@ -5,6 +5,9 @@ Suspect Hanin swears that this disk is just random junk he happened to have.
 
 Task domain: Disk Forensics
 
-hint: Use VeraCrypt for decrypting the image. The key to figuring out the password is somewhere in the partitions...
+<details>
+<summary>hint</summary>
+Use VeraCrypt for decrypting the image. The key to figuring out the password is somewhere in the partitions...
+</details>
 
 
